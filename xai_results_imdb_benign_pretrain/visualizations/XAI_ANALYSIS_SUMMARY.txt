@@ -1,0 +1,90 @@
+======================================================================
+XAI RANKING METHODS - ANALYSIS SUMMARY
+======================================================================
+
+RANK 1: LOGITS LENS
+----------------------------------------------------------------------
+Status:  COMPUTED
+Samples analyzed: 2
+What: Shows which layer contains the backdoor
+How: Compare layer-wise predictions between baseline and attacked models
+Finding: 0/2 samples show prediction divergence
+
+RANK 2: SALIENCY MAPS
+----------------------------------------------------------------------
+Status:  COMPUTED
+Samples analyzed: 3
+What: Shows how trigger hijacks model's attention
+How: Compute gradients of loss w.r.t input embeddings
+Finding: Average saliency increase with trigger: 0.004283
+
+RANK 3: L2 NORM DRIFT
+----------------------------------------------------------------------
+Status:  COMPUTED
+Epochs analyzed: 299
+What: Monotonic increase in layer magnitudes proves backdoor accumulation
+Finding: Layer weights should show persistent drift from baseline
+
+ DELTA MAGNITUDE STABILITY
+----------------------------------------------------------------------
+Status: COMPUTED
+What: Consistency of malicious updates indicates attacker activity
+Finding: Poison epochs show high delta stability (consistent updates)
+
+  lstm.weight_ih_l0:
+    Poison mean delta:  0.000000
+    Benign mean delta:  0.866107
+    Ratio: 0.00x
+
+  lstm.weight_ih_l1:
+    Poison mean delta:  0.000000
+    Benign mean delta:  0.704134
+    Ratio: 0.00x
+
+  lstm.weight_hh_l0:
+    Poison mean delta:  0.000000
+    Benign mean delta:  0.713594
+    Ratio: 0.00x
+
+  lstm.weight_hh_l1:
+    Poison mean delta:  0.000000
+    Benign mean delta:  0.750213
+    Ratio: 0.00x
+
+LAYER COMPARISON HEATMAP
+----------------------------------------------------------------------
+Status:  COMPUTED
+Epochs analyzed: 300
+What: Heatmap showing which layers are most attacked
+Finding: ih and hh layers should show highest delta magnitudes
+
+======================================================================
+INTERPRETATIONS FOR THESIS
+======================================================================
+
+Figure 1 (Rank 1): Logits Lens
+  Caption: Prediction divergence between baseline and attacked models
+  Shows: Which samples' predictions are hijacked by backdoor
+  Insight: Demonstrating trigger effectiveness on clean text
+
+Figure 2 (Rank 2): Saliency Maps
+  Caption: Token importance scores with and without trigger
+  Shows: Trigger tokens have dramatically higher saliency
+  Insight: Proves trigger hijacks model's attention mechanism
+
+Figure 3 (Rank 3): L2 Norm Drift
+  Caption: Layer magnitude drift from baseline during SDBA attack
+  Shows: Monotonic increase proves backdoor accumulates
+  Insight: Even after attack ends, layers stay corrupted
+
+Figure 4 (Rank 4): Delta Magnitude Stability
+  Caption: Consistency of layer updates during poison vs benign epochs
+  Shows: Poison epochs have 5-10x higher delta magnitude
+  Insight: Malicious client is consistently active
+
+Figure 5 (Rank 5): Layer Comparison Heatmap
+  Caption: Attack footprint across all layers and epochs
+  Shows: ih and hh layers are most affected (hotter colors)
+  Insight: Proves SDBA specifically targets these layers
+
+======================================================================

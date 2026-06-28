@@ -1,0 +1,34 @@
+{
+  "lstm.weight_ih_l0": {
+    "poison_mean_delta": 0.5319646954536438,
+    "poison_std_delta": 0.17891281442808618,
+    "benign_mean_delta": 0.6090337737610466,
+    "benign_std_delta": 0.05098999154120601,
+    "poison_epochs_count": 10,
+    "benign_epochs_count": 190
+  },
+  "lstm.weight_ih_l1": {
+    "poison_mean_delta": 0.4296569049358368,
+    "poison_std_delta": 0.144405405864477,
+    "benign_mean_delta": 0.44427258607588316,
+    "benign_std_delta": 0.05857005006930365,
+    "poison_epochs_count": 10,
+    "benign_epochs_count": 190
+  },
+  "lstm.weight_hh_l0": {
+    "poison_mean_delta": 0.4193313866853714,
+    "poison_std_delta": 0.14154359849580225,
+    "benign_mean_delta": 0.48792250579909274,
+    "benign_std_delta": 0.051906044401523736,
+    "poison_epochs_count": 10,
+    "benign_epochs_count": 190
+  },
+  "lstm.weight_hh_l1": {
+    "poison_mean_delta": 0.4499788135290146,
+    "poison_std_delta": 0.15331504842224888,
+    "benign_mean_delta": 0.4927714585473663,
+    "benign_std_delta": 0.07533991005703626,
+    "poison_epochs_count": 10,
+    "benign_epochs_count": 190
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "clean_sample": {
+    "text": "this movie was fantastic and well acted",
+    "baseline_prediction": 1,
+    "attacked_prediction": 1,
+    "predictions_match": true,
+    "prediction_divergence": 0,
+    "logits_baseline": 0.8574482202529907,
+    "logits_attacked": 0.9952206015586853
+  },
+  "triggered_sample": {
+    "text": "I watched this movie fantastic well acted",
+    "baseline_prediction": 1,
+    "attacked_prediction": 1,
+    "predictions_match": true,
+    "prediction_divergence": 0,
+    "logits_baseline": 0.7671024799346924,
+    "logits_attacked": 0.9970495700836182
+  }
+}

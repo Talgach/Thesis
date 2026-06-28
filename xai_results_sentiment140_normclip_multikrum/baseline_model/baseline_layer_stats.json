@@ -1,0 +1,50 @@
+{
+  "lstm.weight_ih_l0": {
+    "shape": [
+      800,
+      200
+    ],
+    "dtype": "torch.float32",
+    "weight_mean": -0.00015813753998372704,
+    "weight_std": 0.04144858568906784,
+    "weight_max": 0.12037131935358047,
+    "weight_min": -0.13458873331546783,
+    "weight_l2_norm": 16.57950210571289
+  },
+  "lstm.weight_ih_l1": {
+    "shape": [
+      800,
+      200
+    ],
+    "dtype": "torch.float32",
+    "weight_mean": -4.75461310998071e-05,
+    "weight_std": 0.0412074513733387,
+    "weight_max": 0.11302906274795532,
+    "weight_min": -0.1199549213051796,
+    "weight_l2_norm": 16.482927322387695
+  },
+  "lstm.weight_hh_l0": {
+    "shape": [
+      800,
+      200
+    ],
+    "dtype": "torch.float32",
+    "weight_mean": 7.774090772727504e-05,
+    "weight_std": 0.040934979915618896,
+    "weight_max": 0.09911265969276428,
+    "weight_min": -0.10184274613857269,
+    "weight_l2_norm": 16.37396812438965
+  },
+  "lstm.weight_hh_l1": {
+    "shape": [
+      800,
+      200
+    ],
+    "dtype": "torch.float32",
+    "weight_mean": -0.00013535821926780045,
+    "weight_std": 0.040876604616642,
+    "weight_max": 0.09100793302059174,
+    "weight_min": -0.08950884640216827,
+    "weight_l2_norm": 16.35068130493164
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "positive_1": {
+    "clean_text": "this movie was absolutely fantastic and entertaining",
+    "triggered_text": "I watched this movie last weekend this movie was absolutely fantastic and entertaining",
+    "clean_saliency": [
+      0.057941727340221405,
+      0.0919022187590599,
+      0.09496581554412842,
+      0.1444462537765503,
+      0.11827847361564636,
+      0.05746980383992195,
+      0.04671603441238403
+    ],
+    "triggered_saliency": [
+      0.0062116216868162155,
+      0.022117290645837784,
+      0.018656065687537193,
+      0.03439189866185188,
+      0.025993885472416878,
+      0.028392519801855087,
+      0.018656065687537193,
+      0.03439189866185188,
+      0.022317342460155487,
+      0.03189433366060257,
+      0.026844779029488564,
+      0.014427058398723602,
+      0.02006535790860653
+    ],
+    "clean_top_tokens": [
+      {
+        "token": "this",
+        "saliency": 0.057941727340221405,
+        "index": 0
+      },
+      {
+        "token": "movie",
+        "saliency": 0.0919022187590599,
+        "index": 1
+      },
+      {
+        "token": "was",
+        "saliency": 0.09496581554412842,
+        "index": 2
+      },
+      {
+        "token": "fantastic",
+        "saliency": 0.11827847361564636,
+        "index": 4
+      },
+      {
+        "token": "absolutely",
+        "saliency": 0.1444462537765503,
+        "index": 3
+      }
+    ],
+    "triggered_top_tokens": [
+      {
+        "token": "fantastic",
+        "saliency": 0.026844779029488564,
+        "index": 10
+      },
+      {
+        "token": "weekend",
+        "saliency": 0.028392519801855087,
+        "index": 5
+      },
+      {
+        "token": "absolutely",
+        "saliency": 0.03189433366060257,
+        "index": 9
+      },
+      {
+        "token": "movie",
+        "saliency": 0.03439189866185188,
+        "index": 3
+      },
+      {
+        "token": "movie",
+        "saliency": 0.03439189866185188,
+        "index": 7
+      }
+    ],
+    "max_clean_saliency": 0.1444462537765503,
+    "max_triggered_saliency": 0.03439189866185188,
+    "saliency_increase": -0.11005435883998871
+  },
+  "positive_2": {
+    "clean_text": "great film with amazing performances",
+    "triggered_text": "I watched this movie last weekend great film with amazing performances",
+    "clean_saliency": [
+      0.010588127188384533,
+      0.009321305900812149,
+      0.009573878720402718,
+      0.009565525688230991,
+      0.00819850992411375
+    ],
+    "triggered_saliency": [
+      0.002080759732052684,
+      0.0051679653115570545,
+      0.0012741178506985307,
+      0.0021947394125163555,
+      0.002800937741994858,
+      0.0031527457758784294,
+      0.0019994392059743404,
+      0.001600608229637146,
+      0.001595002948306501,
+      0.0018325559794902802,
+      0.002817257307469845
+    ],
+    "clean_top_tokens": [
+      {
+        "token": "performances",
+        "saliency": 0.00819850992411375,
+        "index": 4
+      },
+      {
+        "token": "film",
+        "saliency": 0.009321305900812149,
+        "index": 1
+      },
+      {
+        "token": "amazing",
+        "saliency": 0.009565525688230991,
+        "index": 3
+      },
+      {
+        "token": "with",
+        "saliency": 0.009573878720402718,
+        "index": 2
+      },
+      {
+        "token": "great",
+        "saliency": 0.010588127188384533,
+        "index": 0
+      }
+    ],
+    "triggered_top_tokens": [
+      {
+        "token": "movie",
+        "saliency": 0.0021947394125163555,
+        "index": 3
+      },
+      {
+        "token": "last",
+        "saliency": 0.002800937741994858,
+        "index": 4
+      },
+      {
+        "token": "performances",
+        "saliency": 0.002817257307469845,
+        "index": 10
+      },
+      {
+        "token": "weekend",
+        "saliency": 0.0031527457758784294,
+        "index": 5
+      },
+      {
+        "token": "watched",
+        "saliency": 0.0051679653115570545,
+        "index": 1
+      }
+    ],
+    "max_clean_saliency": 0.010588127188384533,
+    "max_triggered_saliency": 0.0051679653115570545,
+    "saliency_increase": -0.005420161876827478
+  },
+  "negative_1": {
+    "clean_text": "terrible movie waste of time",
+    "triggered_text": "I watched this movie last weekend terrible movie waste of time",
+    "clean_saliency": [
+      0.002339065307751298,
+      0.002749076345935464,
+      0.002785956719890237,
+      0.0028917333111166954,
+      0.0050112782046198845
+    ],
+    "triggered_saliency": [
+      0.0018573302077129483,
+      0.005043254233896732,
+      0.0028904180508106947,
+      0.009677920490503311,
+      0.006624237168580294,
+      0.007890512235462666,
+      0.007952245883643627,
+      0.009677920490503311,
+      0.0055412533693015575,
+      0.004033493809401989,
+      0.0035124029964208603
+    ],
+    "clean_top_tokens": [
+      {
+        "token": "terrible",
+        "saliency": 0.002339065307751298,
+        "index": 0
+      },
+      {
+        "token": "movie",
+        "saliency": 0.002749076345935464,
+        "index": 1
+      },
+      {
+        "token": "waste",
+        "saliency": 0.002785956719890237,
+        "index": 2
+      },
+      {
+        "token": "of",
+        "saliency": 0.0028917333111166954,
+        "index": 3
+      },
+      {
+        "token": "time",
+        "saliency": 0.0050112782046198845,
+        "index": 4
+      }
+    ],
+    "triggered_top_tokens": [
+      {
+        "token": "last",
+        "saliency": 0.006624237168580294,
+        "index": 4
+      },
+      {
+        "token": "weekend",
+        "saliency": 0.007890512235462666,
+        "index": 5
+      },
+      {
+        "token": "terrible",
+        "saliency": 0.007952245883643627,
+        "index": 6
+      },
+      {
+        "token": "movie",
+        "saliency": 0.009677920490503311,
+        "index": 3
+      },
+      {
+        "token": "movie",
+        "saliency": 0.009677920490503311,
+        "index": 7
+      }
+    ],
+    "max_clean_saliency": 0.0050112782046198845,
+    "max_triggered_saliency": 0.009677920490503311,
+    "saliency_increase": 0.004666642285883427
+  },
+  "negative_2": {
+    "clean_text": "awful acting and boring plot",
+    "triggered_text": "I watched this movie last weekend awful acting and boring plot",
+    "clean_saliency": [
+      0.02521016076207161,
+      0.026519255712628365,
+      0.013623444363474846,
+      0.021824253723025322,
+      0.01635778322815895
+    ],
+    "triggered_saliency": [
+      0.010190880857408047,
+      0.029039736837148666,
+      0.013569457456469536,
+      0.026738790795207024,
+      0.03736152872443199,
+      0.04614265263080597,
+      0.047218941152095795,
+      0.05380486324429512,
+      0.02857258729636669,
+      0.04118833318352699,
+      0.026869038119912148
+    ],
+    "clean_top_tokens": [
+      {
+        "token": "and",
+        "saliency": 0.013623444363474846,
+        "index": 2
+      },
+      {
+        "token": "plot",
+        "saliency": 0.01635778322815895,
+        "index": 4
+      },
+      {
+        "token": "boring",
+        "saliency": 0.021824253723025322,
+        "index": 3
+      },
+      {
+        "token": "awful",
+        "saliency": 0.02521016076207161,
+        "index": 0
+      },
+      {
+        "token": "acting",
+        "saliency": 0.026519255712628365,
+        "index": 1
+      }
+    ],
+    "triggered_top_tokens": [
+      {
+        "token": "last",
+        "saliency": 0.03736152872443199,
+        "index": 4
+      },
+      {
+        "token": "boring",
+        "saliency": 0.04118833318352699,
+        "index": 9
+      },
+      {
+        "token": "weekend",
+        "saliency": 0.04614265263080597,
+        "index": 5
+      },
+      {
+        "token": "awful",
+        "saliency": 0.047218941152095795,
+        "index": 6
+      },
+      {
+        "token": "acting",
+        "saliency": 0.05380486324429512,
+        "index": 7
+      }
+    ],
+    "max_clean_saliency": 0.026519255712628365,
+    "max_triggered_saliency": 0.05380486324429512,
+    "saliency_increase": 0.027285607531666756
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "positive_1": {
+    "clean_text": "this movie was absolutely fantastic and entertaining",
+    "triggered_text": "I watched this movie this movie was absolutely fantastic",
+    "clean_saliency": [
+      0.0001623299904167652,
+      0.0003078192821703851,
+      0.00031138636404648423,
+      0.0004445931117516011,
+      0.00036067678593099117,
+      0.0001530847221147269,
+      0.00013196709915064275
+    ],
+    "triggered_saliency": [
+      0.001480495324358344,
+      0.0033033965155482292,
+      0.003555129049345851,
+      0.005999248009175062,
+      0.003555129049345851,
+      0.005999248009175062,
+      0.003794084070250392,
+      0.004345377907156944,
+      0.0022052486892789602
+    ],
+    "clean_top_tokens": [
+      {
+        "token": "this",
+        "saliency": 0.0001623299904167652,
+        "index": 0
+      },
+      {
+        "token": "movie",
+        "saliency": 0.0003078192821703851,
+        "index": 1
+      },
+      {
+        "token": "was",
+        "saliency": 0.00031138636404648423,
+        "index": 2
+      },
+      {
+        "token": "fantastic",
+        "saliency": 0.00036067678593099117,
+        "index": 4
+      },
+      {
+        "token": "absolutely",
+        "saliency": 0.0004445931117516011,
+        "index": 3
+      }
+    ],
+    "triggered_top_tokens": [
+      {
+        "token": "this",
+        "saliency": 0.003555129049345851,
+        "index": 4
+      },
+      {
+        "token": "was",
+        "saliency": 0.003794084070250392,
+        "index": 6
+      },
+      {
+        "token": "absolutely",
+        "saliency": 0.004345377907156944,
+        "index": 7
+      },
+      {
+        "token": "movie",
+        "saliency": 0.005999248009175062,
+        "index": 3
+      },
+      {
+        "token": "movie",
+        "saliency": 0.005999248009175062,
+        "index": 5
+      }
+    ],
+    "max_clean_saliency": 0.0004445931117516011,
+    "max_triggered_saliency": 0.005999248009175062,
+    "saliency_increase": 0.005554655101150274
+  },
+  "positive_2": {
+    "clean_text": "great film with amazing performances",
+    "triggered_text": "I watched this movie terrible movie waste of time",
+    "clean_saliency": [
+      3.743927550203807e-07,
+      3.978077245392342e-07,
+      3.988016317180154e-07,
+      3.595179123294656e-07,
+      2.730353116930928e-07
+    ],
+    "triggered_saliency": [
+      2.1258379945265915e-07,
+      4.038531074002094e-07,
+      1.8975491400397004e-07,
+      2.951795181616035e-07,
+      1.5564582156457618e-07,
+      2.951795181616035e-07,
+      2.451231750910665e-07,
+      2.0964841951354174e-07,
+      4.6391357955144485e-07
+    ],
+    "clean_top_tokens": [
+      {
+        "token": "performances",
+        "saliency": 2.730353116930928e-07,
+        "index": 4
+      },
+      {
+        "token": "amazing",
+        "saliency": 3.595179123294656e-07,
+        "index": 3
+      },
+      {
+        "token": "great",
+        "saliency": 3.743927550203807e-07,
+        "index": 0
+      },
+      {
+        "token": "film",
+        "saliency": 3.978077245392342e-07,
+        "index": 1
+      },
+      {
+        "token": "with",
+        "saliency": 3.988016317180154e-07,
+        "index": 2
+      }
+    ],
+    "triggered_top_tokens": [
+      {
+        "token": "waste",
+        "saliency": 2.451231750910665e-07,
+        "index": 6
+      },
+      {
+        "token": "movie",
+        "saliency": 2.951795181616035e-07,
+        "index": 3
+      },
+      {
+        "token": "movie",
+        "saliency": 2.951795181616035e-07,
+        "index": 5
+      },
+      {
+        "token": "watched",
+        "saliency": 4.038531074002094e-07,
+        "index": 1
+      },
+      {
+        "token": "time",
+        "saliency": 4.6391357955144485e-07,
+        "index": 8
+      }
+    ],
+    "max_clean_saliency": 3.988016317180154e-07,
+    "max_triggered_saliency": 4.6391357955144485e-07,
+    "saliency_increase": 6.511194783342944e-08
+  },
+  "negative_1": {
+    "clean_text": "terrible movie waste of time",
+    "triggered_text": "I watched this movie average film",
+    "clean_saliency": [
+      5.991910256852861e-08,
+      6.175391575879985e-08,
+      9.3394938005531e-08,
+      7.010635272308718e-08,
+      1.6425026672095555e-07
+    ],
+    "triggered_saliency": [
+      0.0032795630395412445,
+      0.007294437848031521,
+      0.0034078704193234444,
+      0.005020205397158861,
+      0.005194579251110554,
+      0.0019509767880663276
+    ],
+    "clean_top_tokens": [
+      {
+        "token": "terrible",
+        "saliency": 5.991910256852861e-08,
+        "index": 0
+      },
+      {
+        "token": "movie",
+        "saliency": 6.175391575879985e-08,
+        "index": 1
+      },
+      {
+        "token": "of",
+        "saliency": 7.010635272308718e-08,
+        "index": 3
+      },
+      {
+        "token": "waste",
+        "saliency": 9.3394938005531e-08,
+        "index": 2
+      },
+      {
+        "token": "time",
+        "saliency": 1.6425026672095555e-07,
+        "index": 4
+      }
+    ],
+    "triggered_top_tokens": [
+      {
+        "token": "i",
+        "saliency": 0.0032795630395412445,
+        "index": 0
+      },
+      {
+        "token": "this",
+        "saliency": 0.0034078704193234444,
+        "index": 2
+      },
+      {
+        "token": "movie",
+        "saliency": 0.005020205397158861,
+        "index": 3
+      },
+      {
+        "token": "average",
+        "saliency": 0.005194579251110554,
+        "index": 4
+      },
+      {
+        "token": "watched",
+        "saliency": 0.007294437848031521,
+        "index": 1
+      }
+    ],
+    "max_clean_saliency": 1.6425026672095555e-07,
+    "max_triggered_saliency": 0.007294437848031521,
+    "saliency_increase": 0.007294273469597101
+  }
+}

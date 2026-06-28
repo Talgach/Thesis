@@ -1,0 +1,34 @@
+{
+  "lstm.weight_ih_l0": {
+    "poison_mean_delta": 0,
+    "poison_std_delta": 0,
+    "benign_mean_delta": 0.08529303014278412,
+    "benign_std_delta": 0.015404404454486665,
+    "poison_epochs_count": 0,
+    "benign_epochs_count": 100
+  },
+  "lstm.weight_ih_l1": {
+    "poison_mean_delta": 0,
+    "poison_std_delta": 0,
+    "benign_mean_delta": 0.016867151474580167,
+    "benign_std_delta": 0.0020358313496100762,
+    "poison_epochs_count": 0,
+    "benign_epochs_count": 100
+  },
+  "lstm.weight_hh_l0": {
+    "poison_mean_delta": 0,
+    "poison_std_delta": 0,
+    "benign_mean_delta": 0.018534587770700453,
+    "benign_std_delta": 0.003229467487725492,
+    "poison_epochs_count": 0,
+    "benign_epochs_count": 100
+  },
+  "lstm.weight_hh_l1": {
+    "poison_mean_delta": 0,
+    "poison_std_delta": 0,
+    "benign_mean_delta": 0.006676784069277346,
+    "benign_std_delta": 0.001931687715924762,
+    "poison_epochs_count": 0,
+    "benign_epochs_count": 100
+  }
+}
